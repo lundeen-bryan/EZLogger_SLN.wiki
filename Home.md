@@ -15,44 +15,8 @@
 <p><strong>Future contributors</strong> seeking to understand the structure, conventions, and workflows.</p>
 </li>
 </ul>
-<hr>
-<h1>Table of Contents</h1>
-<ul>
-<li>
-<p><a href="https://chatgpt.com/c/68101022-a34c-8009-8a3c-571d5f7c0660#project-overview">Project Overview</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Setup-Guide">Setup Guide</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Architecture-Overview">Architecture Overview</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Configuration-Management">Configuration Management</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/User-Controls-&amp;-Forms">User Controls &amp; Forms</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Task-List-and-Alerts-System">Task List and Alerts System</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Report-Processing-Workflows">Report Processing Workflows</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Utilities-and-Reusable-Helpers">Utilities and Reusable Helpers</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Testing-and-Dummy-Data">Testing and Dummy Data</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Coding-Standards">Coding Standards</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/Future-Enhancements">Future Enhancements</a></p>
-</li>
-</ul>
-<hr>
+
+
 <h1>Project Overview</h1>
 <p>EZLogger streamlines the forensic reporting workflow inside Microsoft Word by integrating:</p>
 <ul>
