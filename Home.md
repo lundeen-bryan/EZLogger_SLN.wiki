@@ -69,7 +69,7 @@ Git Repository | Private GitHub repo with potential for future Wiki/public expan
 <h1>Contribution Guidelines (WIP)</h1>
 <ul>
 <li>
-<p>Follow <a href="https://chatgpt.com/c/Coding-Standards">Coding Standards</a> for naming, error handling, and documentation.</p>
+<p>Follow Coding Standards for naming, error handling, and documentation.</p>
 </li>
 <li>
 <p>Before editing Helpers or Handlers, check if the feature is already covered.</p>
@@ -82,13 +82,13 @@ Git Repository | Private GitHub repo with potential for future Wiki/public expan
 <h1>See Also</h1>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/c/Configuration-Management">Configuration Management</a></p>
+<p>Configuration Management</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Task-List-and-Alerts-System">Task List and Alerts System</a></p>
+<p>Task List and Alerts System</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Utilities-and-Reusable-Helpers">Utilities and Reusable Helpers</a></p>
+<p>Utilities and Reusable Helpers</p>
 </li>
 </ul>
 <blockquote>
@@ -98,7 +98,7 @@ Git Repository | Private GitHub repo with potential for future Wiki/public expan
 <h2>Last Updated: April 28, 2025</h2>
 <hr>
 <h1>Next Steps</h1>
-<p>You can start exploring by heading to the <a href="https://chatgpt.com/c/Setup-Guide">Setup Guide</a>.</p>
+<p>You can start exploring by heading to the Setup Guide.</p>
 <hr></body></html><!--EndFragment-->
 </body>
 </html># EZLogger
