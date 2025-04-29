@@ -1,5 +1,3 @@
-# Architecture Overview
-
 This page covers several important architectural patterns used in EZLogger, focusing on clean separation between logic and UI, cross-view communication, and how WPF UserControls are hosted inside WinForms forms in the VSTO environment.
 
 <!-- TOC -->
