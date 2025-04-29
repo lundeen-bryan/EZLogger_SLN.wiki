@@ -107,7 +107,7 @@ Generated filename format:
 
 Example:
 ```
-Smith, John Progress Report 2025-04-26.docx
+SMITH, John Progress Report 2025-04-26.docx
 ```
 
 - **Patient Name**: Taken from Word document property `Patient Name`.
