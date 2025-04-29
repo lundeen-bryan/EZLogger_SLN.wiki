@@ -20,7 +20,7 @@ Flags mismatches visually and logs them for review.
 
 #### SharePoint Integration:
 
-Saves data and documents to SharePoint using REST API or CSOM.
+Saves data and documents to SharePoint a local synced copy using OneDrive.
 Supports retries and maintains logs of all interactions.
 
 #### PDF Conversion:
