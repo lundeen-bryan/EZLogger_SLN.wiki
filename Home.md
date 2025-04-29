@@ -116,17 +116,7 @@ This wiki is intended for:
 
 # Table of Contents
 
-- [[Project Overview](https://chatgpt.com/c/68101022-a34c-8009-8a3c-571d5f7c0660#project-overview)](#project-overview)
-- [[Setup Guide](https://chatgpt.com/c/Setup-Guide)](Setup-Guide)
-- [[Architecture Overview](https://chatgpt.com/c/Architecture-Overview)](Architecture-Overview)
-- [[Configuration Management](https://chatgpt.com/c/Configuration-Management)](Configuration-Management)
-- [[User Controls & Forms](https://chatgpt.com/c/User-Controls-&-Forms)](User-Controls-&-Forms)
-- [[Task List and Alerts System](https://chatgpt.com/c/Task-List-and-Alerts-System)](Task-List-and-Alerts-System)
-- [[Report Processing Workflows](https://chatgpt.com/c/Report-Processing-Workflows)](Report-Processing-Workflows)
-- [[Utilities and Reusable Helpers](https://chatgpt.com/c/Utilities-and-Reusable-Helpers)](Utilities-and-Reusable-Helpers)
-- [[Testing and Dummy Data](https://chatgpt.com/c/Testing-and-Dummy-Data)](Testing-and-Dummy-Data)
-- [[Coding Standards](https://chatgpt.com/c/Coding-Standards)](Coding-Standards)
-- [[Future Enhancements](https://chatgpt.com/c/Future-Enhancements)](Future-Enhancements)
+TBD
 
 ---
 
@@ -165,7 +155,7 @@ Development adheres to a pragmatic semi-MVVM model customized for the constraint
 
 # Contribution Guidelines (WIP)
 
-- Follow [[Coding Standards](https://chatgpt.com/c/Coding-Standards)](Coding-Standards) for naming, error handling, and documentation.
+- Coding Standards article TBD
 - Before editing Helpers or Handlers, check if the feature is already covered.
 - Propose major design changes via GitHub Issues or Discussions first.
 
@@ -173,9 +163,9 @@ Development adheres to a pragmatic semi-MVVM model customized for the constraint
 
 # See Also
 
-- [[Configuration Management](https://chatgpt.com/c/Configuration-Management)](Configuration-Management)
-- [[Task List and Alerts System](https://chatgpt.com/c/Task-List-and-Alerts-System)](Task-List-and-Alerts-System)
-- [[Utilities and Reusable Helpers](https://chatgpt.com/c/Utilities-and-Reusable-Helpers)](Utilities-and-Reusable-Helpers)
+- (Configuration-Management)
+- (Task-List-and-Alerts-System)
+- (Utilities-and-Reusable-Helpers)
 
 > "Build for the analyst, debug for the developer, document for the future." 🚀
 
