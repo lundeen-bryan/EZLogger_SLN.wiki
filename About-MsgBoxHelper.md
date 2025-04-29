@@ -8,7 +8,7 @@ This helper replaces the more complex and scattered `CustomMsgBoxHandler` patter
 
 ---
 
-## Why MsgBoxHelper?
+## Problem
 
 Traditional `MessageBox.Show()` calls block the UI thread, which can be frustrating for VSTO users who need to interact with Word documents. The `MsgBoxHelper`:
 
