@@ -64,4 +64,7 @@ Dim vstoDoc As Microsoft.Office.Tools.Word.Document = Globals.Factory.GetVstoObj
 </body>
 </html>
 
+### SEE ALSO:
 
+- https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.tools.word.document?view=vsto-2022
+- https://learn.microsoft.com/en-us/visualstudio/vsto/word-object-model-overview?view=vs-2022&tabs=csharp
